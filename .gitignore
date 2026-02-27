@@ -1,0 +1,12 @@
+# Ignore environment variable files
+backend/.env
+frontend/.env
+
+# Python environment
+backend/.venv/
+
+# Node modules
+frontend/node_modules/
+
+# build outputs
+frontend/dist/
